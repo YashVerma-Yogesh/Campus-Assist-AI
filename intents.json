@@ -1,0 +1,89 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey","hy", "Good morning", "Good evening", "Is anyone there", "Start chat"],
+      "responses": ["Hi there. Ask me about courses, fees, admissions, hostel, faculty, placements, exams, transport, or contact details."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses are available", "Which courses do you offer", "Programs offered", "List of courses", "Courses", "Study options", "What can I study", "Available degrees", "Show courses", "Tell me about courses"],
+      "responses": ["We offer B.Tech, M.Tech, MBA, and MCA. B.Tech branches include CSE, AI and ML, ECE, Electrical, Mechanical, and Civil."]
+    },
+    {
+      "tag": "branches",
+      "patterns": ["Which branches are available", "Branches", "Departments", "Engineering branches", "Do you have CSE", "AI ML branch", "Civil branch", "Mechanical branch"],
+      "responses": ["Major branches include CSE, AI and ML, ECE, Electrical, Mechanical, and Civil."]
+    },
+    {
+      "tag": "fees",
+      "patterns": ["What is the fee", "What are the fees", "Fee structure", "Course fees", "BTech fees", "MTech fees", "MBA fees", "How much is admission fee", "College charges", "Tuition cost", "What are the tuition fees"],
+      "responses": ["The exact fee depends on the course and category. For a final estimate, contact the admission office or check the official fee notice."]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["When does admission start", "How do I apply", "Admission process", "How to apply", "Admission form", "Eligibility for admission", "Documents required for admission", "Entrance exam required", "How do I apply for admission"],
+      "responses": ["Admissions usually start in May or June. Apply through the college admission portal with your marksheets, ID proof, photo, and entrance exam details if required."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["Is hostel available", "Hostel facilities", "Are there hostels", "Do you provide accommodation", "Boys hostel", "Girls hostel", "Mess facility", "Hostel security", "Hostel information"],
+      "responses": ["Yes, hostel facilities are available for boys and girls with mess, security, and basic amenities. Hostel admission is usually handled during college admission."]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["Faculty", "Teachers", "Professors", "Teaching staff", "Who are the teachers", "Faculty details", "Department faculty"],
+      "responses": ["Faculty details are available department-wise. You can ask for B.Tech faculty or M.Tech faculty."]
+    },
+    {
+      "tag": "faculty_btech",
+      "patterns": ["B", "BTech faculty", "B Tech teachers", "BTech professors", "Undergraduate faculty", "Engineering faculty"],
+      "responses": ["B.Tech faculty are organized by department: CSE, AI and ML, ECE, Electrical, Mechanical, and Civil."]
+    },
+    {
+      "tag": "faculty_mtech",
+      "patterns": ["M", "MTech faculty", "M Tech teachers", "MTech professors", "Postgraduate faculty"],
+      "responses": ["M.Tech faculty are available for postgraduate departments such as CSE, ECE, Mechanical, Civil, and related specializations."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["Placement", "Placements", "Job opportunities", "Campus placement", "Companies visiting campus", "Training and placement", "Highest package", "Internship support"],
+      "responses": ["The Training and Placement Cell supports internships, resume preparation, aptitude practice, campus drives, and company interviews."]
+    },
+    {
+      "tag": "scholarship",
+      "patterns": ["Scholarship", "Scholarships", "Financial help", "Fee concession", "Government scholarship", "Merit scholarship"],
+      "responses": ["Scholarships may be available based on merit, category, and government schemes. The admission office can confirm eligibility and required documents."]
+    },
+    {
+      "tag": "library",
+      "patterns": ["Library", "Books", "Study material", "Digital library", "Reading room", "Library timing"],
+      "responses": ["The college library provides books, reference material, journals, reading space, and digital resources for students."]
+    },
+    {
+      "tag": "transport",
+      "patterns": ["Transport", "Bus facility", "College bus", "How to reach college", "Route", "Pickup point", "Travel facility"],
+      "responses": ["Transport facilities may be available on selected routes. Contact the transport office for bus routes, pickup points, and fees."]
+    },
+    {
+      "tag": "exams",
+      "patterns": ["Exam schedule", "When are the exams", "Internal exams", "Semester exam", "Result", "Admit card", "Exam form", "Backlog exam"],
+      "responses": ["Exam schedules, admit cards, and results are usually shared through the college notice board or student portal."]
+    },
+    {
+      "tag": "contact",
+      "patterns": ["Contact details", "Phone number", "Email", "How can I contact college", "Admission office number", "College address", "Help desk", "Contact information"],
+      "responses": ["You can contact the admission office at admissions_college@gmail.com or call +91-XXXXXXXXXX between 9 AM and 5 PM."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Thanks a lot", "That helped", "Helpful"],
+      "responses": ["You're welcome.", "Happy to help."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Thanks bye", "Exit", "Close chat"],
+      "responses": ["Goodbye. Ask anytime if you need more college information.", "Thanks for chatting. Have a good day."]
+    }
+  ]
+}
