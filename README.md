@@ -1,11 +1,9 @@
 # CampusAssist AI
 
-College support chatbot with a Flask backend and a dark chat frontend inspired by the provided `index.html`.
+College support chatbot with a Flask backend and a dark chat frontend.
 
 ## Run
-
-```powershell
-cd "C:\Users\Yash\Desktop\codxbot2"
+open files in vs code or in any other editor then 
 python -m pip install -r requirements.txt
 python app.py
 ```
