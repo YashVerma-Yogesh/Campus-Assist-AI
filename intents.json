@@ -17,7 +17,7 @@
     },
     {
       "tag": "fees",
-      "patterns": ["What is the fee", "What are the fees", "Fee structure", "Course fees", "BTech fees", "MTech fees", "MBA fees", "How much is admission fee", "College charges", "Tuition cost", "What are the tuition fees"],
+      "patterns": ["What is the fee", "Tuition","What are the fees", "Fee structure", "Course fees", "BTech fees", "MTech fees", "MBA fees", "How much is admission fee", "College charges", "Tuition cost", "What are the tuition fees"],
       "responses": ["The exact fee depends on the course and category. For a final estimate, contact the admission office or check the official fee notice."]
     },
     {
